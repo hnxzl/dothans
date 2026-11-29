@@ -1,0 +1,9 @@
+add_newline = false
+format = "[hnxzl](bold cyan) [󰈺](blue) [❯](bold green) "
+right_format = ""
+
+[time]
+disabled = true
+
+[cmd_duration]
+disabled = true

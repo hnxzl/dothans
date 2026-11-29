@@ -1,0 +1,15 @@
+#!/bin/bash
+set -e
+T=/usr/share/sddm/themes/pixie
+ext="${2##*.}"
+case "${ext,,}" in png|jpg|jpeg|webp) ;; *) exit 1 ;; esac
+case "$1" in
+  wallpaper)
+    install -m644 "$2" "$T/assets/background.${ext,,}"
+    sed -i "s|^background=.*|background=assets/background.${ext,,}|" "$T/theme.conf"
+    ;;
+  face)
+    magick "$2" -resize 512x512^ -gravity center -extent 512x512 -quality 92 "$T/assets/avatar.jpg"
+    chmod 644 "$T/assets/avatar.jpg"
+    ;;
+esac

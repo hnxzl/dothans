@@ -1,0 +1,11 @@
+
+@import "colors.rasi"
+* { background-color: transparent; text-color: @fg; }
+window { background-color: @bg; border: 1px; border-color: @border-c; border-radius: 18px; padding: 14px; }
+inputbar { padding: 8px 12px; background-color: @bg-alt; border-radius: 10px; spacing: 8px; }
+prompt { text-color: @accent; }
+listview { margin: 10px 0 0 0; spacing: 6px; }
+element { padding: 6px 10px; border-radius: 10px; }
+element selected.normal { background-color: @bg-alt; text-color: @accent; }
+window { width: 420px; }
+listview { lines: 6; fixed-height: false; }

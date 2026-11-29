@@ -1,0 +1,62 @@
+
+[theme]
+mode = "dark"
+shell_mode = "dark"
+source = "wallpaper"
+wallpaper_scheme = "m3-content"
+pure_black_dark = false
+
+[shell]
+corner_radius_scale = 1.25
+button_borders = true
+input_borders = true
+popup_borders = true
+card_borders = true
+popup_shadows = true
+clipboard_enabled = true
+circular_avatar = true
+
+[shell.panel]
+transparency_mode = "glass"
+borders = true
+border_color = "outline_variant"
+border_width = 1.0
+shadow = true
+launcher_placement = "floating"
+clipboard_placement = "floating"
+control_center_placement = "floating"
+wallpaper_placement = "floating"
+session_placement = "floating"
+launcher_position = "center"
+clipboard_position = "center"
+
+[bar]
+order = ["default"]
+
+[bar.default]
+position = "top"
+enabled = true
+layer = "top"
+thickness = 38
+background_opacity = 0.38
+compositor_blur = true
+border = "outline_variant"
+border_width = 0.6
+shadow = true
+radius = 14
+margin_ends = "25%"
+margin_edge = 8
+padding = 12
+widget_spacing = 8
+capsule = false
+start = ["launcher", "workspaces"]
+center = ["clock"]
+end = ["sysmon", "network", "tray", "notifications", "volume", "brightness", "battery", "control-center"]
+
+
+[wallpaper]
+directory = "~/Pictures/Wallpapers"
+enabled = true
+
+
+fill_mode = "crop"
